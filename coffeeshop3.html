@@ -11,6 +11,10 @@
     
     <div class="logo">کافی شاپ گلزار</div>
   <nav>
+ <a href="#" id="cartIcon">
+    🛒 سبد خرید
+    <span id="cartCount">0</span>
+</a>
     <a href="#home">صفحه اصلی</a>
     <a href="#drinks">نوشیدنی ها</a>
     <a href="#cakes">کیک ها</a>
@@ -20,15 +24,12 @@
 </header>
 
 
-<section id="home" class="home">
+<section class="home">
     <h2>به کافی شاپ گلزارخوش آمدید </h2>
     <p>طعم خوش  لحطه ها  باماتجربه کنید</p>
-    
-
 <div class="search">
 <input type="text" placeholder="جستجو کنید">
 </div>
-</header>
 <img src="d:\poroject\1.png" alt="">
 <section  class="hero" id="home">
     <div class="hero-text">
@@ -41,101 +42,137 @@
 
 
 </section>
+
 <section id="drinks">
+
 <h2 class="section-title">انواع نوشیدنی ها</h2>
-<h3 class="category-title">نوشیدنی های  کرم</h3>
+
+<h3 class="category-title">نوشیدنی های گرم و کرمی</h3>
+
 <div class="drink-container">
-    <div class="drink-card"> 
-       <img src="d:\poroject\photo_2026-11-18_02-27-47.jpg" alt="">
-        <h3>اسپر سو</h3>
+
+    <div class="drink-card">
+        <img src="d:\poroject\photo_2026-11-18_02-27-47.jpg" alt="">
+        <h3>اسپرسو</h3>
+        <p>قیمت: 100 افغانی</p>
+        <button onclick="addToCart('اسپرسو',100)">افزودن به سبد خرید</button>
     </div>
 
     <div class="drink-card">
         <img src="d:\poroject\123.jpg" alt="">
-    <h3>کاپوچینو</h3>
+        <h3>کاپوچینو</h3>
+        <p>قیمت: 150 افغانی</p>
+        <button onclick="addToCart('کاپوچینو',150)">افزودن به سبد خرید</button>
     </div>
 
-<div class="drink-card">
-    <img src="d:\poroject\photo_2026-11-15_04-22-25.jpg" alt="">
-    <h3>چای</h3>
+    <div class="drink-card">
+        <img src="d:\poroject\photo_2026-11-15_04-22-25.jpg" alt="">
+        <h3>چای</h3>
+        <p>قیمت: 50 افغانی</p>
+        <button onclick="addToCart('چای',50)">افزودن به سبد خرید</button>
+    </div>
+
+    <div class="drink-card">
+        <img src="d:\poroject\photo_2026-11-15_03-28-35 (2).jpg" alt="">
+        <h3>شکلات داغ</h3>
+        <p>قیمت: 120 افغانی</p>
+        <button onclick="addToCart('شکلات داغ',120)">افزودن به سبد خرید</button>
+        
+    </div>
+
+    <div class="drink-card">
+        <img src="d:\poroject\photo_2026-11-16_03-23-52.jpg" alt="">
+        <h3>شیر چای</h3>
+        <p>قیمت: 100 افغانی</p>
+        <button onclick="addToCart('شیر چای',100)">افزودن به سبد خرید</button>
+    </div>
+
+    <div class="drink-card">
+        <img src="d:\poroject\photo_2026-11-16_03-28-52.jpg" alt="">
+        <h3>شیر توت فرنگی</h3>
+        <p>قیمت: 150 افغانی</p>
+        <button onclick="addToCart('شیر توت فرنگی',150)">افزودن به سبد خرید</button>
+    </div>
+
 </div>
-
-<div class="drink-card">
-    <img src="d:\poroject\photo_2026-11-15_03-28-35 (2).jpg" alt="">
-    <h3>شکلات داغ</h3>
-</div>
-
-<div class="drink-card">
-    <img src="d:\poroject\photo_2026-11-16_03-23-52.jpg" alt="">
-<h3>شیر چای</h3>
-</div>
-
-<div class="drink-card">
-    <img src="d:\poroject\photo_2026-11-16_03-28-52.jpg" alt="">
-    <h3>شیر توت فرهنگی</h3>
-</div>
-
-
-</div>
-
 
 <h3 class="category-title">نوشیدنی های سرد</h3>
 
 <div class="drink-container">
 
-<div class="drink-card">
-    <img src="d:\poroject\New folder\photo_2026-11-18_03-02-11.jpg" alt="">
-    <h3>آب پرتقال</h3>
-</div>
+    <div class="drink-card">
+        <img src="d:\poroject\New folder\photo_2026-11-18_03-02-11.jpg" alt="">
+        <h3>آب پرتقال</h3>
+        <p>قیمت: 100 افغانی</p>
+        <button onclick="addToCart('آب پرتقال',100)">افزودن به سبد خرید</button>
+    </div>
 
-<div class="drink-card">
-    <img src="d:\poroject\New folder\photo_2026-11-18_03-02-16.jpg" alt="">
-    <h3>آب طالبی</h3>
-</div>
+    <div class="drink-card">
+        <img src="d:\poroject\New folder\photo_2026-11-18_03-02-16.jpg" alt="">
+        <h3>آب طالبی</h3>
+        <p>قیمت: 100 افغانی</p>
+        <button onclick="addToCart('آب طالبی',100)">افزودن به سبد خرید</button>
+    </div>
 
-<div class="drink-card">
-    <img src="d:\poroject\photo_2026-11-15_03-37-40.jpg" alt="">
-<h3>آب انار</h3>
-</div>
+    <div class="drink-card">
+        <img src="d:\poroject\photo_2026-11-15_03-37-40.jpg" alt="">
+        <h3>آب انار</h3>
+        <p>قیمت: 120 افغانی</p>
+        <button onclick="addToCart('آب انار',120)">افزودن به سبد خرید</button>
+    </div>
 
-<div class="drink-card">
-    <img src="d:\poroject\photo_2026-11-15_03-03-34.jpg" alt="">
-    <h3>آب اناناس</h3>
+    <div class="drink-card">
+        <img src="d:\poroject\photo_2026-11-15_03-03-34.jpg" alt="">
+        <h3>آب آناناس</h3>
+        <p>قیمت: 120 افغانی</p>
+        <button onclick="addToCart('آب آناناس',120)">افزودن به سبد خرید</button>
     </div>
 
     <div class="drink-card">
         <img src="d:\poroject\New folder\photo_2026-11-18_03-02-13.jpg" alt="">
-        <h3> لیموناد</h3>
+        <h3>لیموناد</h3>
+        <p>قیمت: 80 افغانی</p>
+        <button onclick="addToCart('لیموناد',80)">افزودن به سبد خرید</button>
     </div>
 
     <div class="drink-card">
         <img src="d:\poroject\photo_2026-11-15_03-03-33.jpg" alt="">
-        <h3>آب  انبه</h3>
+        <h3>آب انبه</h3>
+        <p>قیمت: 120 افغانی</p>
+        <button onclick="addToCart('آب انبه',120)">افزودن به سبد خرید</button>
     </div>
-
 
     <div class="drink-card">
         <img src="d:\poroject\photo_2026-11-15_03-03-35.jpg" alt="">
         <h3>آب هندوانه</h3>
+        <p>قیمت: 100 افغانی</p>
+        <button onclick="addToCart('آب هندوانه',100)">افزودن به سبد خرید</button>
     </div>
 
     <div class="drink-card">
         <img src="d:\poroject\New folder\photo_2026-11-18_03-02-17.jpg" alt="">
         <h3>قهوه سرد</h3>
-     </div>
+        <p>قیمت: 150 افغانی</p>
+        <button onclick="addToCart('قهوه سرد',150)">افزودن به سبد خرید</button>
+    </div>
 
-     <div class="drink-card">
+    <div class="drink-card">
         <img src="d:\poroject\New folder\photo_2026-11-18_03-02-19.jpg" alt="">
-        <h3>أب هویچ</h3>
-     </div>
-   </div>
+        <h3>آب هویچ</h3>
+        <p>قیمت: 100 افغانی</p>
+        <button onclick="addToCart('آب هویچ',100)">افزودن به سبد خرید</button>
+    </div>
 
-  </main> 
-  
+</div>
 </section>
 
+
+
 <!-- بخش انواع کیک -->
+
+  
 <section id="cakes">
+
     <h2 class="section-title">انواع کیک</h2>
 
     <div class="cake-container">
@@ -143,35 +180,48 @@
         <div class="cake-card">
             <img src="d:\poroject\New folder\photo_2026-11-18_03-30-07.jpg" alt="">
             <h4>کیک شکلاتی</h4>
+            <p>قیمت: 150 افغانی</p>
+            <button onclick="addToCart('کیک شکلاتی',150)">افزودن به سبد خرید</button>
         </div>
 
         <div class="cake-card">
             <img src="d:\poroject\New folder\photo_2026-11-18_03-30-08.jpg" alt="">
             <h4>کیک توت فرنگی</h4>
+            <p>قیمت: 150 افغانی</p>
+            <button onclick="addToCart('کیک توت فرنگی',150)">افزودن به سبد خرید</button>
         </div>
 
         <div class="cake-card">
             <img src="d:\poroject\New folder\photo_2026-11-18_03-30-11.jpg" alt="">
             <h4>کیک وانیلی</h4>
+            <p>قیمت: 120 افغانی</p>
+            <button onclick="addToCart('کیک وانیلی',120)">افزودن به سبد خرید</button>
         </div>
 
         <div class="cake-card">
             <img src="d:\poroject\New folder\photo_2026-11-18_03-30-05.jpg" alt="">
             <h4>کیک معمولی</h4>
+            <p>قیمت: 100 افغانی</p>
+            <button onclick="addToCart('کیک معمولی',100)">افزودن به سبد خرید</button>
         </div>
 
         <div class="cake-card">
             <img src="d:\poroject\New folder\photo_2026-11-18_03-30-13.jpg" alt="">
             <h4>کیک نارگیلی</h4>
+            <p>قیمت: 130 افغانی</p>
+            <button onclick="addToCart('کیک نارگیلی',130)">افزودن به سبد خرید</button>
         </div>
 
         <div class="cake-card">
             <img src="d:\poroject\New folder\photo_2026-11-18_03-30-04.jpg" alt="">
             <h4>کیک میوه ای</h4>
+            <p>قیمت: 150 افغانی</p>
+            <button onclick="addToCart('کیک میوه ای',150)">افزودن به سبد خرید</button>
         </div>
 
     </div>
 </section>
+
 <section class="about" id="about">
      <h2> تماس با ما</h2>
     <h2>درباره کافی شاپ گلزار</h2>
@@ -191,6 +241,41 @@
     </div>
 </footer>
 </section>
+
+<div id="cartModal" class="cart-modal">
+
+    <!-- کد پنجره سبد خرید اینجا -->
+
+</div>
+
+<div class="cart-content">
+
+    <span id="closeCart" class="close-cart">&times;</span>
+
+    <h2>سبد خرید گلزار</h2>
+
+    <div id="cartItems">
+        سبد خرید شما خالی است.
+    </div>
+
+    <hr>
+
+    <p>
+        تعداد محصولات:
+        <span id="totalCount">0</span>
+    </p>
+
+    <h3>
+        مجموع قیمت:
+        <span id="totalPrice">0</span>
+        افغانی
+    </h3>
+    <button id="purchaseBtn" class="purchase-btn">
+    خریداری
+</button>
+</div>
+
+<script src="coffeeshop3.js"></script>
 </body>
 </html>
 
